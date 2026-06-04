@@ -48,8 +48,12 @@ find_package(yalp REQUIRED)
 target_link_libraries(your_target PRIVATE yalp::yalp)
 ```
 
+## Example Usage
 
-### Scaling rule
+[see simmonitor](https://github.com/Spacefreak18/simmonitor/blob/39a3b3fae5e018f8663d591e07a87cd11d573e50/src/simmonitor/telemetry/telemetry.c#L395)
+
+
+## Scaling rule
 
 MoTeC reconstructs the physical value from the stored integer as:
 
